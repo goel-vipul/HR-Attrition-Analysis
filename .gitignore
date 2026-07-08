@@ -1,0 +1,21 @@
+# Environment & Credentials
+.env
+
+# Raw data (downloaded, not committed)
+data/raw/
+
+# Generated outputs
+outputs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# Power BI (binary, too large for git)
+powerbi/*.pbix
